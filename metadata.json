@@ -1,0 +1,5 @@
+{
+  "name": "CineBooking - Movie Ticket Booking",
+  "description": "A modern movie ticket booking platform with seat selection, payment, and e-ticket management.",
+  "requestFramePermissions": []
+}
